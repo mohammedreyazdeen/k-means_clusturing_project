@@ -1,0 +1,11 @@
+This project demonstrates the implementation of the K-Means clustering algorithm from scratch using NumPy on a synthetic two-dimensional dataset generated with the make_blobs function.
+
+The K-Means algorithm was implemented without using any high-level clustering libraries. The algorithm includes centroid initialization, assignment of points to the nearest centroid using Euclidean distance, and updating centroids based on the mean of assigned points. This process is repeated until convergence.
+
+To determine the optimal number of clusters, both the Elbow Method and Silhouette Score were used for k values ranging from 2 to 10.
+
+Silhouette analysis supported this result, with the highest silhouette score observed at k = 4.
+
+The final clustering using k = 4 closely matched the ground truth labels.
+
+Although K-Means is sensitive to initialization and assumes spherical clusters, it performed effectively for this dataset. Based on both quantitative metrics and visual inspection, k = 4 is the most appropriate choice.

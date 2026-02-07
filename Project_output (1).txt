@@ -1,0 +1,10 @@
+k = 2 | WCSS = 20577.73 | Silhouette Score = 0.4403
+k = 3 | WCSS = 3426.26  | Silhouette Score = 0.7613
+k = 4 | WCSS = 948.89   | Silhouette Score = 0.7911
+k = 5 | WCSS = 856.97   | Silhouette Score = 0.6654
+k = 6 | WCSS = 816.26   | Silhouette Score = 0.6535
+k = 7 | WCSS = 733.17   | Silhouette Score = 0.5577
+k = 8 | WCSS = 633.84   | Silhouette Score = 0.4324
+k = 9 | WCSS = 601.05   | Silhouette Score = 0.4690
+k = 10| WCSS = 546.09   | Silhouette Score = 0.4639
+
